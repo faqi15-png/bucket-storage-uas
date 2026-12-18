@@ -1,0 +1,47 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local PHP configuration
+php.ini
+**/php.ini
+
+# User uploads
+storage/uploads/*
+!storage/uploads/
+
+# Logs and runtime files
+*.log
+*.pid
+*.seed
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Temporary and cache files
+tmp/
+temp/
+.tmp/
+.cache/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# PHP tooling and dependencies
+vendor/
+.phpunit.result.cache
+
+# Vercel local state
+.vercel/
+
+# UAS assignment PDF
+/SOAL_UAS_PROJECT_CLOUD COMPUTING _SUBARKAH ABDULLAH - Subarkah Abdullah.pdf
